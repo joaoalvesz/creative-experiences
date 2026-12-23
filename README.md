@@ -19,7 +19,7 @@ Uma rosa se abre com “Eu te amo” em 100 idiomas. Explore as pétalas ou faç
 
 Escreva uma carta para alguém. Ao tocar na tela, as palavras se juntam em um envelope que guarda sua mensagem.
 
-- **Carta Digital 5.0** · [Abrir experiência](https://joaoalvesz.github.io/creative-experiences/projects/cartas/) · [Baixar para usar no computador](https://joaoalvesz.github.io/creative-experiences/?baixar=Carta-Digital)
+- **Carta Digital** · [Abrir experiência](https://joaoalvesz.github.io/creative-experiences/projects/cartas/) · [Baixar para usar no computador](https://joaoalvesz.github.io/creative-experiences/?baixar=Carta-Digital)
 
 Abra o arquivo com dois cliques. Não precisa instalar nada.
 
